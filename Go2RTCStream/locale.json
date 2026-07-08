@@ -1,0 +1,36 @@
+{
+    "translations": {
+        "de": {
+            "go2rtc server": "go2rtc-Server",
+            "Host (go2rtc API, as seen from Symcon)": "Host (go2rtc-API, aus Sicht von Symcon)",
+            "API port": "API-Port",
+            "Client host (IP the browser uses to reach go2rtc)": "Client-Host (IP, unter der der Browser go2rtc erreicht)",
+            "Leave client host empty to reuse the host above. Do not use 127.0.0.1 if the visualization is opened on another device.": "Client-Host leer lassen, um den obigen Host zu verwenden. Nicht 127.0.0.1 eintragen, wenn die Visualisierung auf einem anderen Gerät geöffnet wird.",
+            "Stream": "Stream",
+            "Stream name": "Streamname",
+            "Source URL (RTSP)": "Quell-URL (RTSP)",
+            "Playback mode": "Wiedergabemodus",
+            "WebRTC + MSE (recommended)": "WebRTC + MSE (empfohlen)",
+            "WebRTC only": "Nur WebRTC",
+            "MSE only": "Nur MSE",
+            "HLS": "HLS",
+            "Register stream automatically on apply": "Stream beim Übernehmen automatisch registrieren",
+            "Register stream": "Stream registrieren",
+            "Check status": "Status prüfen",
+            "Stream active": "Stream aktiv",
+            "Stream name not configured": "Kein Streamname konfiguriert",
+            "go2rtc API error (see message log)": "go2rtc-API-Fehler (siehe Meldungen)",
+            "Stream (WebFront)": "Stream (WebFront)",
+            "No stream configured": "Kein Stream konfiguriert",
+            "Stream name and source URL must be configured before registering": "Streamname und Quell-URL müssen vor der Registrierung konfiguriert sein",
+            "Registering stream \"%s\" failed: %s": "Registrierung von Stream \"%s\" fehlgeschlagen: %s",
+            "Stream \"%s\" registered successfully": "Stream \"%s\" erfolgreich registriert",
+            "go2rtc API not reachable: %s": "go2rtc-API nicht erreichbar: %s",
+            "Unexpected API response: %s": "Unerwartete API-Antwort: %s",
+            "go2rtc reports %d stream(s):": "go2rtc meldet %d Stream(s):",
+            "(this instance)": "(diese Instanz)",
+            "Warning: stream \"%s\" is not registered yet": "Achtung: Stream \"%s\" ist noch nicht registriert",
+            "Tile URL:": "Kachel-URL:"
+        }
+    }
+}

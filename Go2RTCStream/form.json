@@ -1,0 +1,106 @@
+{
+    "elements": [
+        {
+            "type": "ExpansionPanel",
+            "caption": "go2rtc server",
+            "expanded": true,
+            "items": [
+                {
+                    "type": "ValidationTextBox",
+                    "name": "Host",
+                    "caption": "Host (go2rtc API, as seen from Symcon)"
+                },
+                {
+                    "type": "NumberSpinner",
+                    "name": "Port",
+                    "caption": "API port",
+                    "minimum": 1,
+                    "maximum": 65535
+                },
+                {
+                    "type": "ValidationTextBox",
+                    "name": "ClientHost",
+                    "caption": "Client host (IP the browser uses to reach go2rtc)"
+                },
+                {
+                    "type": "Label",
+                    "caption": "Leave client host empty to reuse the host above. Do not use 127.0.0.1 if the visualization is opened on another device."
+                }
+            ]
+        },
+        {
+            "type": "ExpansionPanel",
+            "caption": "Stream",
+            "expanded": true,
+            "items": [
+                {
+                    "type": "ValidationTextBox",
+                    "name": "StreamName",
+                    "caption": "Stream name"
+                },
+                {
+                    "type": "ValidationTextBox",
+                    "name": "SourceURL",
+                    "caption": "Source URL (RTSP)"
+                },
+                {
+                    "type": "Select",
+                    "name": "Mode",
+                    "caption": "Playback mode",
+                    "options": [
+                        {
+                            "caption": "WebRTC + MSE (recommended)",
+                            "value": "webrtc,mse"
+                        },
+                        {
+                            "caption": "WebRTC only",
+                            "value": "webrtc"
+                        },
+                        {
+                            "caption": "MSE only",
+                            "value": "mse"
+                        },
+                        {
+                            "caption": "HLS",
+                            "value": "hls"
+                        }
+                    ]
+                },
+                {
+                    "type": "CheckBox",
+                    "name": "AutoRegister",
+                    "caption": "Register stream automatically on apply"
+                }
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "Button",
+            "caption": "Register stream",
+            "onClick": "echo GO2RTC_RegisterStream($id);"
+        },
+        {
+            "type": "Button",
+            "caption": "Check status",
+            "onClick": "echo GO2RTC_CheckStatus($id);"
+        }
+    ],
+    "status": [
+        {
+            "code": 102,
+            "icon": "active",
+            "caption": "Stream active"
+        },
+        {
+            "code": 104,
+            "icon": "inactive",
+            "caption": "Stream name not configured"
+        },
+        {
+            "code": 200,
+            "icon": "error",
+            "caption": "go2rtc API error (see message log)"
+        }
+    ]
+}

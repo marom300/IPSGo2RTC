@@ -1,0 +1,15 @@
+{
+    "id": "{750DD914-4E68-4B68-B1A5-FDCE2109ADB7}",
+    "name": "Go2RTCStream",
+    "type": 3,
+    "vendor": "",
+    "aliases": [
+        "go2rtc Stream",
+        "Kamera-Stream (go2rtc)"
+    ],
+    "parentRequirements": [],
+    "childRequirements": [],
+    "implemented": [],
+    "prefix": "GO2RTC",
+    "url": ""
+}
