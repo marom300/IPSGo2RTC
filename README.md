@@ -1,4 +1,4 @@
-# Go2RTC – IP-Symcon Modul
+# IPSGo2RTC – go2rtc-Modul für IP-Symcon
 
 Bindet [go2rtc](https://github.com/AlexxIT/go2rtc) als alternatives Stream-Backend in die
 Kachel-Visualisierung von IP-Symcon 8.x ein. Ziel ist der direkte Vergleich von
@@ -10,7 +10,7 @@ WebRTC/MSE/HLS über ein iframe auf `stream.html` von go2rtc.
 
 | Datei | Zweck |
 |---|---|
-| `library.json` | Library "Go2RTC" |
+| `library.json` | Library "IPSGo2RTC" |
 | `Go2RTCStream/module.json` | Device-Instanz "Go2RTCStream" (Prefix `GO2RTC`) |
 | `Go2RTCStream/module.php` | Modullogik (API-Registrierung, Kachel, HTMLBox) |
 | `Go2RTCStream/form.json` | Konfigurationsformular inkl. Buttons |
@@ -83,12 +83,12 @@ netsh advfirewall firewall add rule name="go2rtc WebRTC UDP" dir=in action=allow
 
 1. Dieses Repository auf einen Git-Server pushen (z. B. GitHub, siehe unten).
 2. Symcon-Konsole → **Kern Instanzen → Module Control → Hinzufügen** → Repo-URL
-   eintragen (z. B. `https://github.com/<user>/Go2RTC.git`).
+   eintragen (z. B. `https://github.com/marom300/IPSGo2RTC.git`).
 
 ### Variante B: Manuell kopieren
 
-Den kompletten Ordner `Go2RTC` (mit `library.json` im Root) nach
-`C:\ProgramData\Symcon\modules\Go2RTC` kopieren und den Symcon-Dienst neu starten
+Den kompletten Ordner `IPSGo2RTC` (mit `library.json` im Root) nach
+`C:\ProgramData\Symcon\modules\IPSGo2RTC` kopieren und den Symcon-Dienst neu starten
 (oder in Module Control "Aktualisieren").
 
 ### Instanz anlegen

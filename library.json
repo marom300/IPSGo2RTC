@@ -1,7 +1,7 @@
 {
     "id": "{BF999199-795E-41F3-9EC9-47D04EA8D6BF}",
     "author": "Roman Martin",
-    "name": "Go2RTC",
+    "name": "IPSGo2RTC",
     "title": "Go2RTC",
     "description": "go2rtc als alternatives Stream-Backend für die IP-Symcon Kachel-Visualisierung (WebRTC/MSE/HLS)",
     "url": "",
